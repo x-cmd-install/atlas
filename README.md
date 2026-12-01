@@ -14,11 +14,11 @@ x install atlas
 
 ## Code insight
 
-Total: **108,709** lines of code across **336** files in the top 5 languages.
+Total: **108,710** lines of code across **336** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 107,326 | 8,572 | 11,573 | 200 |
+| Go | 107,327 | 8,572 | 11,573 | 200 |
 | Sql | 1,133 | 193 | 197 | 125 |
 | Yaml | 168 | 1 | 17 | 2 |
 | Hcl | 47 | 0 | 3 | 8 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-11-17)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 8,856 · **Forks**: 386 · **Open issues**: 912 · **Contributors**: 82
+- **Stars**: 8,858 · **Forks**: 387 · **Open issues**: 918 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 2612 · **Open PRs**: 24 · **Closed issues**: 655 · **Open issues**: 257 · **Commits**: 2787
+- **Releases**: 55 · **Merged PRs**: 2613 · **Open PRs**: 24 · **Closed issues**: 658 · **Open issues**: 260 · **Commits**: 2788
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 5 | 0 | 3 | 3 | 3 |
-| last60d | 2026-10-01 | 1 | 13 | 0 | 10 | 6 | 10 |
-| 90d | 2026-09-01 | 1 | 18 | 0 | 15 | 15 | 17 |
-| last180d | 2026-06-03 | 2 | 27 | 0 | 32 | 34 | 26 |
-| 360d | 2025-12-05 | 5 | 46 | 4 | 85 | 57 | 46 |
-| last720d | 2024-12-10 | 14 | 196 | 11 | 201 | 124 | 198 |
+| 30d | 2026-11-01 | 1 | 6 | 0 | 5 | 7 | 4 |
+| last60d | 2026-10-02 | 1 | 14 | 0 | 12 | 10 | 11 |
+| 90d | 2026-09-02 | 1 | 19 | 0 | 16 | 18 | 18 |
+| last180d | 2026-06-04 | 2 | 27 | 0 | 34 | 38 | 27 |
+| 360d | 2025-12-06 | 5 | 47 | 4 | 87 | 61 | 47 |
+| last720d | 2024-12-11 | 14 | 196 | 11 | 202 | 127 | 198 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for atlas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:37:02Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:27:33Z._
