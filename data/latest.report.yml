@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.4.0"
   latestRelease: "v1.4.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:27:25Z
+  collectedAt: 2026-12-02T22:16:06Z
 timeline:
   created: 2021-04-30
   lastCommit: 2026-12-01
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-11-17
   lastPrerelease: 
 popularity:
-  star: 8858
+  star: 8861
   watcher: 28
   fork: 387
   release: 55
@@ -30,7 +30,7 @@ language:
 totalBytes: 2667446
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 1
     mergedPR: 6
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 7
     commit: 4
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 1
     mergedPR: 14
     openPR: 0
@@ -46,23 +46,23 @@ recent:
     openIssue: 10
     commit: 11
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 1
     mergedPR: 19
     openPR: 0
     closedIssue: 16
-    openIssue: 18
+    openIssue: 16
     commit: 18
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 2
     mergedPR: 27
     openPR: 0
     closedIssue: 34
-    openIssue: 38
+    openIssue: 37
     commit: 27
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 5
     mergedPR: 47
     openPR: 4
@@ -70,23 +70,23 @@ recent:
     openIssue: 61
     commit: 47
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 14
-    mergedPR: 196
-    openPR: 11
-    closedIssue: 202
+    mergedPR: 195
+    openPR: 9
+    closedIssue: 201
     openIssue: 127
-    commit: 198
+    commit: 197
 total:
   release: 55
   mergedPR: 2613
-  openPR: 24
+  openPR: 20
   closedIssue: 658
   openIssue: 260
   commit: 2788
 ---
 path: /home/runner/.x-repo/github.com/ariga/atlas
-collectedAt: 2026-12-01T19:27:27Z
+collectedAt: 2026-12-02T22:16:10Z
 loc:
   Go:
     code: 107327
