@@ -14,11 +14,11 @@ x install atlas
 
 ## Code insight
 
-Total: **108,710** lines of code across **336** files in the top 5 languages.
+Total: **108,815** lines of code across **339** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 107,327 | 8,572 | 11,573 | 200 |
+| Go | 107,432 | 8,594 | 11,587 | 203 |
 | Sql | 1,133 | 193 | 197 | 125 |
 | Yaml | 168 | 1 | 17 | 2 |
 | Hcl | 47 | 0 | 3 | 8 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-11-17)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 2613 · **Open PRs**: 20 · **Closed issues**: 662 · **Open issues**: 262 · **Commits**: 2788
+- **Releases**: 55 · **Merged PRs**: 2614 · **Open PRs**: 20 · **Closed issues**: 662 · **Open issues**: 262 · **Commits**: 2789
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 4 | 0 | 8 | 8 | 4 |
-| last60d | 2026-10-10 | 1 | 10 | 0 | 14 | 12 | 8 |
-| 90d | 2026-09-10 | 1 | 18 | 0 | 19 | 17 | 18 |
-| last180d | 2026-06-12 | 2 | 26 | 0 | 35 | 38 | 26 |
-| 360d | 2025-12-14 | 5 | 47 | 4 | 90 | 63 | 46 |
-| last720d | 2024-12-19 | 14 | 186 | 9 | 197 | 124 | 189 |
+| 30d | 2026-11-10 | 1 | 5 | 0 | 8 | 8 | 5 |
+| last60d | 2026-10-11 | 1 | 9 | 0 | 13 | 12 | 9 |
+| 90d | 2026-09-11 | 1 | 19 | 0 | 19 | 17 | 19 |
+| last180d | 2026-06-13 | 2 | 27 | 0 | 35 | 38 | 27 |
+| 360d | 2025-12-15 | 5 | 48 | 4 | 90 | 63 | 47 |
+| last720d | 2024-12-20 | 14 | 187 | 9 | 197 | 124 | 188 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for atlas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:03:23Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:08:49Z._
