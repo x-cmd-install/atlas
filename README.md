@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,875 · **Forks**: 387 · **Open issues**: 926 · **Contributors**: 82
+- **Stars**: 8,877 · **Forks**: 387 · **Open issues**: 926 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 2614 · **Open PRs**: 20 · **Closed issues**: 662 · **Open issues**: 264 · **Commits**: 2789
+- **Releases**: 55 · **Merged PRs**: 2614 · **Open PRs**: 20 · **Closed issues**: 663 · **Open issues**: 263 · **Commits**: 2789
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 4 | 0 | 8 | 10 | 3 |
-| last60d | 2026-10-16 | 1 | 9 | 0 | 12 | 13 | 9 |
-| 90d | 2026-09-16 | 1 | 19 | 0 | 19 | 18 | 17 |
-| last180d | 2026-06-18 | 2 | 25 | 0 | 35 | 40 | 23 |
-| 360d | 2025-12-20 | 5 | 47 | 4 | 88 | 65 | 47 |
-| last720d | 2024-12-25 | 14 | 186 | 9 | 195 | 126 | 188 |
+| 30d | 2026-11-16 | 1 | 4 | 0 | 8 | 10 | 3 |
+| last60d | 2026-10-17 | 1 | 9 | 0 | 12 | 13 | 9 |
+| 90d | 2026-09-17 | 1 | 19 | 0 | 17 | 18 | 17 |
+| last180d | 2026-06-19 | 2 | 25 | 0 | 35 | 40 | 23 |
+| 360d | 2025-12-21 | 5 | 47 | 4 | 87 | 65 | 47 |
+| last720d | 2024-12-26 | 14 | 186 | 9 | 195 | 126 | 188 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for atlas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:52:26Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:15:58Z._
