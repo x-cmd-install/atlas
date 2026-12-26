@@ -24,16 +24,6 @@ x install atlas
 | Hcl | 47 | 0 | 3 | 8 |
 | Sh | 35 | 10 | 4 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **6.2 / 10**
-
-评分最低的几项:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/ariga/atlas>
@@ -47,7 +37,7 @@ x install atlas
 
 ## 流行度
 
-- **Star**: 8,884 · **Fork**: 389 · **开放 issue**: 932 · **贡献者**: 82
+- **Star**: 8,886 · **Fork**: 388 · **开放 issue**: 932 · **贡献者**: 82
 
 ## 累计统计
 
@@ -57,12 +47,12 @@ x install atlas
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 3 | 0 | 8 | 13 | 3 |
-| last60d | 2026-10-26 | 1 | 9 | 0 | 12 | 15 | 9 |
-| 90d | 2026-09-26 | 1 | 18 | 0 | 18 | 20 | 18 |
-| last180d | 2026-06-28 | 2 | 24 | 0 | 37 | 44 | 24 |
-| 360d | 2025-12-30 | 4 | 48 | 4 | 88 | 67 | 48 |
-| last720d | 2025-01-04 | 14 | 182 | 9 | 196 | 129 | 183 |
+| 30d | 2026-11-26 | 0 | 3 | 0 | 8 | 13 | 3 |
+| last60d | 2026-10-27 | 1 | 9 | 0 | 11 | 15 | 9 |
+| 90d | 2026-09-27 | 1 | 18 | 0 | 18 | 20 | 18 |
+| last180d | 2026-06-29 | 2 | 24 | 0 | 37 | 43 | 24 |
+| 360d | 2025-12-31 | 4 | 48 | 4 | 88 | 67 | 48 |
+| last720d | 2025-01-05 | 14 | 181 | 9 | 196 | 129 | 183 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ atlas 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T07:13:32Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:49:04Z._
