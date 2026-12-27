@@ -37,7 +37,7 @@ Total: **108,815** lines of code across **339** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,886 · **Forks**: 388 · **Open issues**: 932 · **Contributors**: 82
+- **Stars**: 8,885 · **Forks**: 388 · **Open issues**: 932 · **Contributors**: 82
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **108,815** lines of code across **339** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 3 | 0 | 8 | 13 | 3 |
-| last60d | 2026-10-27 | 1 | 9 | 0 | 11 | 15 | 9 |
-| 90d | 2026-09-27 | 1 | 18 | 0 | 18 | 20 | 18 |
-| last180d | 2026-06-29 | 2 | 24 | 0 | 37 | 43 | 24 |
-| 360d | 2025-12-31 | 4 | 48 | 4 | 88 | 67 | 48 |
-| last720d | 2025-01-05 | 14 | 181 | 9 | 196 | 129 | 183 |
+| 30d | 2026-11-27 | 0 | 3 | 0 | 8 | 13 | 3 |
+| last60d | 2026-10-28 | 1 | 8 | 0 | 11 | 15 | 9 |
+| 90d | 2026-09-28 | 1 | 18 | 0 | 18 | 20 | 18 |
+| last180d | 2026-06-30 | 2 | 24 | 0 | 37 | 43 | 24 |
+| 360d | 2026-01-01 | 4 | 48 | 4 | 88 | 67 | 48 |
+| last720d | 2025-01-06 | 14 | 180 | 9 | 196 | 129 | 182 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for atlas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:49:03Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:55:48Z._
