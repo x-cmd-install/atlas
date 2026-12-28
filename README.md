@@ -24,6 +24,16 @@ Total: **108,815** lines of code across **339** files in the top 5 languages.
 | Hcl | 47 | 0 | 3 | 8 |
 | Sh | 35 | 10 | 4 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.2 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/ariga/atlas>
@@ -37,22 +47,22 @@ Total: **108,815** lines of code across **339** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,885 · **Forks**: 388 · **Open issues**: 932 · **Contributors**: 82
+- **Stars**: 8,887 · **Forks**: 388 · **Open issues**: 932 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 2615 · **Open PRs**: 20 · **Closed issues**: 666 · **Open issues**: 266 · **Commits**: 2790
+- **Releases**: 55 · **Merged PRs**: 2615 · **Open PRs**: 20 · **Closed issues**: 667 · **Open issues**: 265 · **Commits**: 2790
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 3 | 0 | 8 | 13 | 3 |
-| last60d | 2026-10-28 | 1 | 8 | 0 | 11 | 15 | 9 |
-| 90d | 2026-09-28 | 1 | 18 | 0 | 18 | 20 | 18 |
-| last180d | 2026-06-30 | 2 | 24 | 0 | 37 | 43 | 24 |
-| 360d | 2026-01-01 | 4 | 48 | 4 | 88 | 67 | 48 |
-| last720d | 2025-01-06 | 14 | 180 | 9 | 196 | 129 | 182 |
+| 30d | 2026-11-28 | 0 | 3 | 0 | 8 | 13 | 2 |
+| last60d | 2026-10-29 | 1 | 8 | 0 | 11 | 15 | 7 |
+| 90d | 2026-09-29 | 1 | 18 | 0 | 18 | 20 | 15 |
+| last180d | 2026-07-01 | 2 | 24 | 0 | 37 | 43 | 24 |
+| 360d | 2026-01-02 | 4 | 48 | 4 | 88 | 66 | 48 |
+| last720d | 2025-01-07 | 13 | 180 | 9 | 193 | 128 | 181 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for atlas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:55:48Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:36:27Z._
